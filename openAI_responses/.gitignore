@@ -1,0 +1,9 @@
+.venv/
+venv/
+__pycache__/
+.env
+*.pyc
+.gradio/
+
+data/private
+vector/store
